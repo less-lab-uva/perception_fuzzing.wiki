@@ -1,4 +1,3 @@
-# Semantic Image Fuzzing of AI Perception Systems
 This repository contains code and high level algorithm descriptions for the paper 
 [Semantic Image Fuzzing of AI Perception Systems (ICSE '22)](Semantic%20Image%20Fuzzing%20of%20AI%20Perception%20Systems.pdf).
 
