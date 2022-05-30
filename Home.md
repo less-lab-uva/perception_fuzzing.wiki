@@ -7,5 +7,5 @@ For instructions on setting up the code and replicating the results from the stu
 
 ## Algorithmic Descriptions
 The Wiki contains additional algorithmic descriptions of the mutations used in the study.
-* [Adding entities]()
+* [Adding an Entity](https://github.com/less-lab-uva/perception_fuzzing/wiki/Adding-an-Entity)
 * [Changing entity color]()
